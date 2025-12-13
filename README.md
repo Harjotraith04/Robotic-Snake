@@ -269,10 +269,6 @@ Contributions are welcome! Feel free to:
 
 This project is open-source. Please provide attribution when using or modifying the code.
 
-## 👨‍💻 Author
-
-**Harjot Singh**
-
 ## 🙏 Acknowledgments
 
 - Carnegie Mellon University (CMU) for sidewinding algorithms
